@@ -53,6 +53,7 @@ section h3{font-size:24px;margin:0 0 10px}
 .steps b{display:block;margin-bottom:4px}.steps span{color:var(--body);font-size:15px}
 
 /* case studies */
+.keyart{width:100%;border-radius:20px;margin-bottom:40px;aspect-ratio:16/7;object-fit:cover}
 .case-head{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:end}
 .facts{display:grid;gap:10px;font-size:14px;color:var(--body);background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
 .facts b{color:var(--navy);display:inline-block;min-width:88px}
@@ -71,6 +72,7 @@ figure{margin:0;background:var(--card);border:1px solid var(--line);border-radiu
 figure .ph{position:relative;aspect-ratio:4/3;background:var(--sand);display:flex;align-items:center;justify-content:center;overflow:hidden}
 figure .ph img,figure .ph video{width:100%;height:100%;object-fit:cover}
 figure .ph.contain img{object-fit:contain;padding:10px}
+figure .ph.top{background:#fff}figure .ph.top img{object-fit:cover;object-position:top;padding:0}
 figure .ph[data-missing]:not(:has(img,video))::after{content:"Image: " attr(data-missing);position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:12px;color:var(--goldsoft);padding:12px;text-align:center}
 figcaption{padding:14px 16px;font-size:14px;color:var(--body)}
 figcaption b{display:block;color:var(--navy);font-size:15px;margin-bottom:2px}
@@ -94,7 +96,8 @@ figcaption b{display:block;color:var(--navy);font-size:15px;margin-bottom:2px}
 .contact{text-align:center}.contact .copy{margin:0 auto 26px}.contact .btns{justify-content:center}
 footer{border-top:1px solid var(--line)}footer .wrap{padding-block:26px;font-size:13px;color:var(--body);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 footer a{font-weight:600;text-decoration:none;color:var(--navy)}
-@media (max-width:820px){.case-head{grid-template-columns:1fr;gap:24px}section{padding:56px 0}.hero{padding:54px 0 40px}}
+@media (max-width:820px){.keyart{width:100%;border-radius:20px;margin-bottom:40px;aspect-ratio:16/7;object-fit:cover}
+.case-head{grid-template-columns:1fr;gap:24px}section{padding:56px 0}.hero{padding:54px 0 40px}}
 </style>
 </head>
 <body>
@@ -137,6 +140,7 @@ footer a{font-weight:600;text-decoration:none;color:var(--navy)}
 
 <!-- CASE STUDY 1: EASTER -->
 <section id="easter"><div class="wrap">
+  <img class="keyart" src="img/easter-key.jpg" alt="Easter at Christ Greenfield: New life is here, over Arizona desert wildflowers" width="2000" height="1126">
   <div class="case-head">
     <div>
       <p class="eyebrow">Featured · Christ Greenfield Church</p>
@@ -168,9 +172,9 @@ footer a{font-weight:600;text-decoration:none;color:var(--navy)}
   <p class="copy">The look was a distinctly Arizona picture of hope and new life: desert wildflowers, open sky, local terrain. Afterward, the feedback we heard was about a well-run schedule, strong attendance and a lot of first-time visitors who felt welcome.</p>
 
   <div class="gallery">
-    <figure><div class="ph" data-missing="easter-ads.jpg"><img src="img/easter-ads.jpg" alt="Google Ads results across Search, Performance Max and YouTube" loading="lazy" onerror="this.remove()"></div><figcaption><b>Paid media</b>Performance across Search, Performance Max and YouTube.</figcaption></figure>
-    <figure><div class="ph" data-missing="easter-hub.jpg"><img src="img/easter-hub.jpg" alt="Easter landing page with service times and visitor information" loading="lazy" onerror="this.remove()"></div><figcaption><b>Campaign hub</b>Service details, visitor information and next steps in one place.</figcaption></figure>
-    <figure><div class="ph" data-missing="easter-sms.jpg"><img src="img/easter-sms.jpg" alt="Automated text message journey" loading="lazy" onerror="this.remove()"></div><figcaption><b>Text journey</b>Daily encouragement and follow-up. Shown from the previous year's campaign.</figcaption></figure>
+    <figure><div class="ph contain top" data-missing="easter-ads.jpg"><img src="img/easter-ads.jpg" alt="Google Ads results across Search, Performance Max and YouTube" loading="lazy" onerror="this.remove()"></div><figcaption><b>Paid media</b>Performance across Search, Performance Max and YouTube.</figcaption></figure>
+    <figure><div class="ph contain top" data-missing="easter-hub.jpg"><img src="img/easter-hub.jpg" alt="Easter landing page with service times and visitor information" loading="lazy" onerror="this.remove()"></div><figcaption><b>Campaign hub</b>Service details, visitor information and next steps in one place.</figcaption></figure>
+    <figure><div class="ph contain top" data-missing="easter-sms.jpg"><img src="img/easter-sms.jpg" alt="Automated text message journey" loading="lazy" onerror="this.remove()"></div><figcaption><b>Text journey</b>Daily encouragement and follow-up. Shown from the previous year's campaign.</figcaption></figure>
     <figure><div class="ph" data-missing="easter-postcard.jpg"><img src="img/easter-postcard.jpg" alt="Printed Easter invitation postcard" loading="lazy" onerror="this.remove()"></div><figcaption><b>Invitation</b>A printed card made for simple, personal sharing.</figcaption></figure>
     <figure><div class="ph" data-missing="easter-next-steps.jpg"><img src="img/easter-next-steps.jpg" alt="Post-Easter next steps postcard" loading="lazy" onerror="this.remove()"></div><figcaption><b>Follow-up</b>Connecting visitors to the next series and Baptism Sunday.</figcaption></figure>
     <figure><div class="ph" data-missing="easter-signage.jpg"><img src="img/easter-signage.jpg" alt="Campus and street signage" loading="lazy" onerror="this.remove()"></div><figcaption><b>Signage</b>Carrying the campaign onto campus and into the neighborhood.</figcaption></figure>
@@ -201,12 +205,6 @@ footer a{font-weight:600;text-decoration:none;color:var(--navy)}
 
   <div class="swatches" aria-label="Series palette"><i style="background:#0A0F2C"></i><i style="background:#121842"></i><i style="background:#3A2D5C"></i><i style="background:#E39A63"></i><i style="background:#E6BE74"></i><i style="background:#F7F1E3"></i></div>
 
-  <div class="gallery wide">
-    <figure><div class="ph" data-missing="advent-key-art.jpg"><img src="img/advent-key-art.jpg" alt="The Line of Promise title art" loading="lazy" onerror="this.remove()"></div><figcaption><b>Key art</b>The finished title art.</figcaption></figure>
-    <figure><div class="ph contain" data-missing="advent-constellations.jpg"><img src="img/advent-constellations.jpg" alt="Constellation illustrations of names from Matthew 1" loading="lazy" onerror="this.remove()"></div><figcaption><b>Constellations</b>Seventeen names, in Matthew's order.</figcaption></figure>
-    <figure><div class="ph" data-missing="advent-slides.jpg"><img src="img/advent-slides.jpg" alt="Series slides" loading="lazy" onerror="this.remove()"></div><figcaption><b>Slides and social</b>Every week, in every size.</figcaption></figure>
-    <figure><div class="ph" data-missing="advent-hub.jpg"><img src="img/advent-hub.jpg" alt="The series hub page" loading="lazy" onerror="this.remove()"></div><figcaption><b>Series hub</b>One page for the team: story, schedule, art and downloads.</figcaption></figure>
-  </div>
   <p class="quiet" style="margin-top:22px">The series is running now, so results will be added after Christmas.</p>
   <div class="btns" style="margin-top:20px"><a class="btn" href="https://christgreenfield.church/advent" target="_blank" rel="noopener">See the live Advent page ↗</a></div>
 </div></section>
@@ -228,11 +226,6 @@ footer a{font-weight:600;text-decoration:none;color:var(--navy)}
     <div><h4>What I did</h4><ul><li>Built the text signup journey and the promo code process</li><li>Kept the weekly blog and text cadence on schedule</li><li>Wrote and contributed messaging and promotion</li><li>Managed T-shirt ordering and logistics</li><li>Coordinated between communications and pastoral leadership</li></ul></div>
     <div><h4>How it landed</h4><ul><li>Launched across every channel with one path from signup to shirt</li><li>Participants shared stories of increased giving and renewed trust</li><li>The closing campaign tied participation to student discipleship, local outreach and global missions</li></ul></div>
   </div>
-  <div class="gallery">
-    <figure><div class="ph" data-missing="giving-1.jpg"><img src="img/giving-1.jpg" alt="90-Day Giving Challenge graphic" loading="lazy" onerror="this.remove()"></div><figcaption><b>Campaign graphics</b></figcaption></figure>
-    <figure><div class="ph" data-missing="giving-2.jpg"><img src="img/giving-2.jpg" alt="Giving Challenge text signup" loading="lazy" onerror="this.remove()"></div><figcaption><b>Text signup</b></figcaption></figure>
-    <figure><div class="ph" data-missing="giving-3.jpg"><img src="img/giving-3.jpg" alt="Giving Challenge T-shirt" loading="lazy" onerror="this.remove()"></div><figcaption><b>Merchandise</b></figcaption></figure>
-  </div>
 </div></section>
 
 <!-- CLIENT WORK -->
@@ -241,15 +234,16 @@ footer a{font-weight:600;text-decoration:none;color:var(--navy)}
   <h2>Selected client and project work</h2>
   <p class="copy">Brand, web and print work for churches, small businesses, nonprofits and creative organizations.</p>
   <div class="work">
-    <figure><div class="ph" data-missing="grove.mp4"><video src="img/grove.mp4" muted loop playsinline autoplay preload="metadata" onerror="this.remove()"></video></div><figcaption><b>The Grove</b>Website strategy, information architecture and content that made a complex organization easier to navigate.</figcaption></figure>
-    <figure><div class="ph" data-missing="aina.mp4"><video src="img/aina.mp4" muted loop playsinline autoplay preload="metadata" onerror="this.remove()"></video></div><figcaption><b>ʻĀina Organics</b>Online store build, visual direction, product experience and photography for a Kauaʻi retail brand.</figcaption></figure>
-    <figure><div class="ph" data-missing="anchored.jpg"><img src="img/anchored.jpg" alt="Anchored Biblical Counseling logo" loading="lazy" onerror="this.remove()"></div><figcaption><b>Anchored Biblical Counseling</b>Brand discovery and identity.</figcaption></figure>
-    <figure><div class="ph" data-missing="annual-report.jpg"><img src="img/annual-report.jpg" alt="Annual report spreads" loading="lazy" onerror="this.remove()"></div><figcaption><b>Annual report</b>Editorial layout and content development with about a dozen contributors.</figcaption></figure>
-    <figure><div class="ph" data-missing="youth-print.jpg"><img src="img/youth-print.jpg" alt="Youth ministry print pieces" loading="lazy" onerror="this.remove()"></div><figcaption><b>Youth ministry print</b>Outreach, events and family communication.</figcaption></figure>
-    <figure><div class="ph" data-missing="arts-publication.jpg"><img src="img/arts-publication.jpg" alt="Regional arts publication" loading="lazy" onerror="this.remove()"></div><figcaption><b>Arts publication</b>Design, creative direction, artwork photography and artist interviews.</figcaption></figure>
-    <figure><div class="ph" data-missing="visitor-guide.jpg"><img src="img/visitor-guide.jpg" alt="Visitor guide" loading="lazy" onerror="this.remove()"></div><figcaption><b>Visitor experience</b>Content organization and editorial design for first-time guests.</figcaption></figure>
-    <figure><div class="ph" data-missing="merch.jpg"><img src="img/merch.jpg" alt="Branded apparel" loading="lazy" onerror="this.remove()"></div><figcaption><b>Merchandise</b>Apparel for church, school and campus communities, plus a Shopify store.</figcaption></figure>
-    <figure><div class="ph" data-missing="conference.jpg"><img src="img/conference.jpg" alt="Conference logo and branding" loading="lazy" onerror="this.remove()"></div><figcaption><b>Conference identity</b>Logo and event branding.</figcaption></figure>
+    <figure><div class="ph"><img src="img/grove.jpg" alt="The Grove welcome book" loading="lazy"></div><figcaption><b>The Grove</b>Website support, welcome book and annual reports for a church with a lot going on.</figcaption></figure>
+    <figure><div class="ph"><img src="img/aina.jpg" alt="ʻĀina Organics soap on a natural washcloth" loading="lazy"></div><figcaption><b>ʻĀina Organics</b>Online store build, visual direction, product experience and photography for a Kauaʻi retail brand.</figcaption></figure>
+    <figure><div class="ph"><img src="img/anchored.jpg" alt="Anchored Biblical Counseling brand board" loading="lazy" style="object-position:top"></div><figcaption><b>Anchored Biblical Counseling</b>Brand discovery and identity.</figcaption></figure>
+    <figure><div class="ph"><img src="img/annual-report.jpg" alt="Annual report spreads" loading="lazy"></div><figcaption><b>Annual report</b>Editorial layout and content development.</figcaption></figure>
+    <figure><div class="ph"><img src="img/youth-print.jpg" alt="Kids and youth ministry print pieces" loading="lazy"></div><figcaption><b>Kids and youth print</b>Outreach, events and family communication.</figcaption></figure>
+    <figure><div class="ph"><img src="img/arts-publication.jpg" alt="Regional arts publication spreads" loading="lazy"></div><figcaption><b>Arts publication</b>Design, creative direction, artwork photography and artist interviews.</figcaption></figure>
+    <figure><div class="ph"><img src="img/posters.jpg" alt="Gallery reception posters" loading="lazy"></div><figcaption><b>Gallery posters</b>Event posters for art gallery receptions.</figcaption></figure>
+    <figure><div class="ph"><img src="img/merch.jpg" alt="Christ Greenfield branded apparel and gear" loading="lazy"></div><figcaption><b>Merchandise</b>Apparel for church, school and campus communities, plus a Shopify store.</figcaption></figure>
+    <figure><div class="ph"><img src="img/conference.jpg" alt="Together Here, Serving There logo" loading="lazy"></div><figcaption><b>Conference identity</b>Logo and event branding.</figcaption></figure>
+    <figure><div class="ph"><img src="img/red-braille.jpg" alt="Red Braille logo on a window" loading="lazy"></div><figcaption><b>Red Braille</b>Logo and identity.</figcaption></figure>
   </div>
 </div></section>
 
