@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kate Kness | Selected Work</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Selected campaign, design, web and systems work by Kate Kness.">
+<meta property="og:title" content="Kate Kness | Selected Work">
+<meta property="og:description" content="Campaigns, design, web and systems work, start to finish.">
+<meta property="og:image" content="https://katekness.com/og.jpg">
+<meta name="theme-color" content="#f5f3eb">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<style>
+:root{--paper:#f5f3eb;--card:#fffdfa;--navy:#544a4a;--body:#6c6464;--line:#e0ddd5;--gold:#86704c;--goldsoft:#b09c79;--sand:#ece6da;
+  --sky:#6f8ea8;--skywash:#e6edf2;--pink:#ea5f95;--pinkwash:#fde6ee;--sunwash:#fff5d6;--green:#3e7a4e;--greenwash:#e9f2e6;
+  --display:"Gloock",Georgia,serif;--accent:"Playfair Display",Georgia,serif;--sans:"Open Sans","Helvetica Neue",Arial,sans-serif;color-scheme:light}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--paper);color:var(--navy);font-family:var(--sans);font-size:16px;line-height:1.65}
+p{margin:0}a{color:inherit}img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:var(--display);font-weight:400;margin:0;line-height:1.1;text-wrap:balance}
+p,li{text-wrap:pretty}
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-left,0px))}
+.eyebrow{font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--gold)}
+.copy{color:var(--body);max-width:62ch}
+.nav{position:sticky;top:0;z-index:5;background:rgba(245,243,235,.93);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
+.brand{font-family:var(--display);font-size:21px;text-decoration:none}
+.nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0;font-size:13px;font-weight:600;overflow-x:auto}
+.nav ul a{text-decoration:none;color:var(--body);white-space:nowrap}.nav ul a:hover{color:var(--navy)}
+@media (max-width:720px){.nav ul li.hs{display:none}}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;border-radius:44px;padding:13px 22px;border:1.5px solid var(--navy);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}.btn.solid{background:var(--navy);color:#fff}
+.btn:focus-visible,a:focus-visible{outline:3px solid #f6c93f;outline-offset:3px}
+
+.hero{padding:76px 0 56px}
+.hero h1{font-size:clamp(40px,6vw,72px);margin:14px 0 20px}
+.hero h1 em{font-family:var(--accent);font-style:italic;font-weight:500}
+.hero .copy{font-size:18px}
+.hero .btns{margin-top:28px}
+
+section{padding:72px 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(30px,4vw,46px);margin:10px 0 16px}
+section h3{font-size:24px;margin:0 0 10px}
+
+/* the method */
+.steps{list-style:none;counter-reset:s;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.steps li::before{content:counter(s,decimal-leading-zero);display:block;font-family:var(--display);font-size:28px;color:var(--goldsoft);margin-bottom:8px}
+.steps b{display:block;margin-bottom:4px}.steps span{color:var(--body);font-size:15px}
+
+/* case studies */
+.case-head{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:end}
+.facts{display:grid;gap:10px;font-size:14px;color:var(--body);background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+.facts b{color:var(--navy);display:inline-block;min-width:88px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:34px 0}
+.stat{border-radius:16px;padding:20px 22px;background:var(--skywash)}
+.stat:nth-child(2){background:var(--pinkwash)}.stat:nth-child(3){background:var(--sunwash)}.stat:nth-child(4){background:var(--greenwash)}
+.stat b{display:block;font-family:var(--display);font-weight:400;font-size:38px;line-height:1.1}
+.stat span{font-size:14px;color:var(--body)}
+.note{font-size:13px;color:var(--body);margin-top:-18px;margin-bottom:30px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px;margin:30px 0}
+.cols h4{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin:0 0 10px}
+.cols ul{margin:0;padding-left:18px;color:var(--body);font-size:15px}.cols li{margin:4px 0}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin-top:30px}
+.gallery.wide{grid-template-columns:repeat(2,1fr)}@media (max-width:720px){.gallery.wide{grid-template-columns:1fr}}
+figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+figure .ph{position:relative;aspect-ratio:4/3;background:var(--sand);display:flex;align-items:center;justify-content:center;overflow:hidden}
+figure .ph img,figure .ph video{width:100%;height:100%;object-fit:cover}
+figure .ph.contain img{object-fit:contain;padding:10px}
+figure .ph[data-missing]:not(:has(img,video))::after{content:"Image: " attr(data-missing);position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:12px;color:var(--goldsoft);padding:12px;text-align:center}
+figcaption{padding:14px 16px;font-size:14px;color:var(--body)}
+figcaption b{display:block;color:var(--navy);font-size:15px;margin-bottom:2px}
+.quiet{color:var(--body);font-size:15px}
+.night{background:#0A0F2C;color:#F7F1E3;border-top:0}
+.night .eyebrow{color:#E6BE74}.night h2,.night h3{color:#F6DFA8}.night .copy,.night .cols ul,.night .facts,.night figcaption,.night .quiet{color:#D9D2C1}
+.night .facts,.night figure{background:rgba(247,241,227,.05);border-color:rgba(230,190,116,.22)}
+.night .facts b,.night figcaption b{color:#F6DFA8}.night .cols h4{color:#E6BE74}
+.night figure .ph{background:#060920}
+.night .btn{border-color:#E6BE74;color:#F6DFA8}.night .btn.solid{background:#F2D9A2;color:#141A3F;border-color:#F2D9A2}
+.swatches{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.swatches i{width:34px;height:34px;border-radius:50%;border:1px solid rgba(230,190,116,.4)}
+
+/* client grid */
+.work{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;margin-top:30px}
+
+/* range */
+.range{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:28px}
+.range div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+.range b{display:block;margin-bottom:6px}.range p{font-size:14.5px;color:var(--body)}
+
+.contact{text-align:center}.contact .copy{margin:0 auto 26px}.contact .btns{justify-content:center}
+footer{border-top:1px solid var(--line)}footer .wrap{padding-block:26px;font-size:13px;color:var(--body);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer a{font-weight:600;text-decoration:none;color:var(--navy)}
+@media (max-width:820px){.case-head{grid-template-columns:1fr;gap:24px}section{padding:56px 0}.hero{padding:54px 0 40px}}
+</style>
+</head>
+<body>
+
+<header class="nav"><div class="wrap">
+  <a class="brand" href="/">Kate Kness</a>
+  <ul>
+    <li><a href="#approach">Approach</a></li>
+    <li><a href="#easter">Easter</a></li>
+    <li><a href="#advent">Advent</a></li>
+    <li class="hs"><a href="#giving">Giving</a></li>
+    <li class="hs"><a href="#clients">Client work</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</div></header>
+
+<main>
+<div class="hero"><div class="wrap">
+  <p class="eyebrow">Selected work · 2021 to now</p>
+  <h1>Campaigns, built <em>end to end.</em></h1>
+  <p class="copy">I'm a marketing and communications strategist with 14 years in IT behind me. Most of what I do sits where strategy, design and systems meet: I plan the campaign, make the pieces, build the pages and forms, run the ads, and watch the numbers after launch. This page walks through a few projects, mostly from my work at Christ Greenfield Church and my freelance clients.</p>
+  <div class="btns">
+    <a class="btn solid" href="#easter">See the Easter campaign</a>
+    <a class="btn" href="mailto:hello@katekness.com">Email me</a>
+  </div>
+</div></div>
+
+<section id="approach"><div class="wrap">
+  <p class="eyebrow">How I build a campaign</p>
+  <h2>One idea, carried into every place people meet it.</h2>
+  <p class="copy">The pieces change from project to project. The order I work in mostly doesn't.</p>
+  <ol class="steps">
+    <li><b>Start with the people</b><span>Who needs to hear this, where they already are, and what we want them to do next.</span></li>
+    <li><b>Find the idea and the look</b><span>A clear message and a visual identity that can stretch from a slide to a yard sign.</span></li>
+    <li><b>Build the system</b><span>Templates, sizes and building blocks so the whole team can make on-brand pieces without waiting on me.</span></li>
+    <li><b>Connect the channels</b><span>Landing page, ads, email, text, app, print and signage, all pointing to the same next step.</span></li>
+    <li><b>Measure and adjust</b><span>Tracking set up before launch, then reporting and changes while it's running and after.</span></li>
+  </ol>
+</div></section>
+
+<!-- CASE STUDY 1: EASTER -->
+<section id="easter"><div class="wrap">
+  <div class="case-head">
+    <div>
+      <p class="eyebrow">Featured · Christ Greenfield Church</p>
+      <h2>Easter 2026</h2>
+      <p class="copy">Easter is one of the biggest weekends of the year for a multi-campus church. The work was getting members and first-time visitors to the right campus and service time, on a fixed deadline, with dozens of deliverables moving between ministry teams, leaders, vendors and creatives. I ran the workflow from planning through launch and built most of the digital side myself.</p>
+    </div>
+    <div class="facts">
+      <div><b>Timeline</b> February to April 2026</div>
+      <div><b>My role</b> Marketing and Communications Strategist, on a team of three</div>
+      <div><b>Channels</b> Web, mobile app, Google Ads, email, text, print, signage</div>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><b>2.5M+</b><span>Google Ads impressions</span></div>
+    <div class="stat"><b>21.8K</b><span>ad clicks</span></div>
+    <div class="stat"><b>27.5K+</b><span>website users</span></div>
+    <div class="stat"><b>14K+</b><span>tracked campaign actions</span></div>
+  </div>
+  <p class="note">Campaign window, February to April 2026. About 60% of website traffic in that window came from Google Ads.</p>
+
+  <div class="cols">
+    <div><h4>Strategy and coordination</h4><ul><li>Easter and Holy Week workflow and timelines</li><li>Cross-team coordination and consistency checks</li><li>Reporting and recommendations after launch</li></ul></div>
+    <div><h4>Digital</h4><ul><li>Easter landing page and homepage takeover</li><li>Holy Week and Palm Sunday pages</li><li>"Invite a Friend" experience, RSVP and volunteer forms</li><li>Visitor FAQ, AI assistant content, Google Business Profile</li><li>Mobile app messaging</li></ul></div>
+    <div><h4>Marketing</h4><ul><li>Google Ads: Performance Max, Search, YouTube</li><li>Multi-touch Easter email series</li><li>"21 Days of Hope" email and text journeys</li><li>Audience segmentation and analytics</li><li>Promotion of an original Easter music video</li></ul></div>
+    <div><h4>Creative and print</h4><ul><li>Campaign identity and Canva asset library</li><li>Holy Week graphics, social and slides</li><li>Invitation postcards and invite yard signs</li><li>Next Steps postcard for the next series and Baptism Sunday</li><li>Street banners, A-frames and pop-up signs</li></ul></div>
+  </div>
+
+  <p class="copy">The look was a distinctly Arizona picture of hope and new life: desert wildflowers, open sky, local terrain. Afterward, the feedback we heard was about a well-run schedule, strong attendance and a lot of first-time visitors who felt welcome.</p>
+
+  <div class="gallery">
+    <figure><div class="ph" data-missing="easter-ads.jpg"><img src="img/easter-ads.jpg" alt="Google Ads results across Search, Performance Max and YouTube" loading="lazy" onerror="this.remove()"></div><figcaption><b>Paid media</b>Performance across Search, Performance Max and YouTube.</figcaption></figure>
+    <figure><div class="ph" data-missing="easter-hub.jpg"><img src="img/easter-hub.jpg" alt="Easter landing page with service times and visitor information" loading="lazy" onerror="this.remove()"></div><figcaption><b>Campaign hub</b>Service details, visitor information and next steps in one place.</figcaption></figure>
+    <figure><div class="ph" data-missing="easter-sms.jpg"><img src="img/easter-sms.jpg" alt="Automated text message journey" loading="lazy" onerror="this.remove()"></div><figcaption><b>Text journey</b>Daily encouragement and follow-up. Shown from the previous year's campaign.</figcaption></figure>
+    <figure><div class="ph" data-missing="easter-postcard.jpg"><img src="img/easter-postcard.jpg" alt="Printed Easter invitation postcard" loading="lazy" onerror="this.remove()"></div><figcaption><b>Invitation</b>A printed card made for simple, personal sharing.</figcaption></figure>
+    <figure><div class="ph" data-missing="easter-next-steps.jpg"><img src="img/easter-next-steps.jpg" alt="Post-Easter next steps postcard" loading="lazy" onerror="this.remove()"></div><figcaption><b>Follow-up</b>Connecting visitors to the next series and Baptism Sunday.</figcaption></figure>
+    <figure><div class="ph" data-missing="easter-signage.jpg"><img src="img/easter-signage.jpg" alt="Campus and street signage" loading="lazy" onerror="this.remove()"></div><figcaption><b>Signage</b>Carrying the campaign onto campus and into the neighborhood.</figcaption></figure>
+  </div>
+</div></section>
+
+<!-- CASE STUDY 2: ADVENT -->
+<section id="advent" class="night"><div class="wrap">
+  <div class="case-head">
+    <div>
+      <p class="eyebrow">In progress · Christ Greenfield Church</p>
+      <h2>The Line of Promise, Advent 2026</h2>
+      <p class="copy">A four-week Advent series built around the genealogy in Matthew 1. The idea: before the manger, a promise, kept through every generation. I built the series as a complete kit, so every campus, ministry and even partner churches could make what they needed from one place.</p>
+    </div>
+    <div class="facts">
+      <div><b>Timeline</b> Launched November 29, 2026</div>
+      <div><b>Scope</b> 4 Sundays, 3 Wednesdays, Christmas</div>
+      <div><b>Includes</b> Identity, illustrations, templates, landing page, shared kit</div>
+    </div>
+  </div>
+
+  <div class="cols">
+    <div><h4>Identity</h4><ul><li>Title art and wordmark</li><li>Night-sky palette and three-font type system</li><li>Seventeen names from Matthew 1, each drawn as a constellation</li><li>Layered title art so anyone can build a matching graphic</li></ul></div>
+    <div><h4>Ready-to-use graphics</h4><ul><li>Slides for every Sunday and Wednesday</li><li>Feed posts, stories and Reel covers</li><li>Church Center event images</li><li>Website banner and email header</li><li>Instagram grid plan</li></ul></div>
+    <div><h4>The system</h4><ul><li>A series hub page with the story, schedule and every file</li><li>Editable Canva templates for slides, feed and stories</li><li>A shared Dropbox kit</li><li>Versions with no church name for partner churches</li></ul></div>
+    <div><h4>Web</h4><ul><li>An animated Advent landing page: the line draws in, the names appear, the star lights last</li></ul></div>
+  </div>
+
+  <div class="swatches" aria-label="Series palette"><i style="background:#0A0F2C"></i><i style="background:#121842"></i><i style="background:#3A2D5C"></i><i style="background:#E39A63"></i><i style="background:#E6BE74"></i><i style="background:#F7F1E3"></i></div>
+
+  <div class="gallery wide">
+    <figure><div class="ph" data-missing="advent-key-art.jpg"><img src="img/advent-key-art.jpg" alt="The Line of Promise title art" loading="lazy" onerror="this.remove()"></div><figcaption><b>Key art</b>The finished title art.</figcaption></figure>
+    <figure><div class="ph contain" data-missing="advent-constellations.jpg"><img src="img/advent-constellations.jpg" alt="Constellation illustrations of names from Matthew 1" loading="lazy" onerror="this.remove()"></div><figcaption><b>Constellations</b>Seventeen names, in Matthew's order.</figcaption></figure>
+    <figure><div class="ph" data-missing="advent-slides.jpg"><img src="img/advent-slides.jpg" alt="Series slides" loading="lazy" onerror="this.remove()"></div><figcaption><b>Slides and social</b>Every week, in every size.</figcaption></figure>
+    <figure><div class="ph" data-missing="advent-hub.jpg"><img src="img/advent-hub.jpg" alt="The series hub page" loading="lazy" onerror="this.remove()"></div><figcaption><b>Series hub</b>One page for the team: story, schedule, art and downloads.</figcaption></figure>
+  </div>
+  <p class="quiet" style="margin-top:22px">The series is running now, so results will be added after Christmas.</p>
+  <div class="btns" style="margin-top:20px"><a class="btn" href="https://christgreenfield.church/advent" target="_blank" rel="noopener">See the live Advent page ↗</a></div>
+</div></section>
+
+<!-- GIVING CHALLENGE -->
+<section id="giving"><div class="wrap">
+  <div class="case-head">
+    <div>
+      <p class="eyebrow">Christ Greenfield Church</p>
+      <h2>90-Day Giving Challenge</h2>
+      <p class="copy">A church-wide generosity challenge that needed one connected journey: sign up by text, get weekly encouragement, order a shirt, hear the stories at the end. I helped shape the strategy and rollout and built the pieces that held it together.</p>
+    </div>
+    <div class="facts">
+      <div><b>My role</b> Contributor on strategy, owner of the signup and fulfillment pieces</div>
+      <div><b>Channels</b> Text, email, blog, mobile app, web, merchandise</div>
+    </div>
+  </div>
+  <div class="cols">
+    <div><h4>What I did</h4><ul><li>Built the text signup journey and the promo code process</li><li>Kept the weekly blog and text cadence on schedule</li><li>Wrote and contributed messaging and promotion</li><li>Managed T-shirt ordering and logistics</li><li>Coordinated between communications and pastoral leadership</li></ul></div>
+    <div><h4>How it landed</h4><ul><li>Launched across every channel with one path from signup to shirt</li><li>Participants shared stories of increased giving and renewed trust</li><li>The closing campaign tied participation to student discipleship, local outreach and global missions</li></ul></div>
+  </div>
+  <div class="gallery">
+    <figure><div class="ph" data-missing="giving-1.jpg"><img src="img/giving-1.jpg" alt="90-Day Giving Challenge graphic" loading="lazy" onerror="this.remove()"></div><figcaption><b>Campaign graphics</b></figcaption></figure>
+    <figure><div class="ph" data-missing="giving-2.jpg"><img src="img/giving-2.jpg" alt="Giving Challenge text signup" loading="lazy" onerror="this.remove()"></div><figcaption><b>Text signup</b></figcaption></figure>
+    <figure><div class="ph" data-missing="giving-3.jpg"><img src="img/giving-3.jpg" alt="Giving Challenge T-shirt" loading="lazy" onerror="this.remove()"></div><figcaption><b>Merchandise</b></figcaption></figure>
+  </div>
+</div></section>
+
+<!-- CLIENT WORK -->
+<section id="clients"><div class="wrap">
+  <p class="eyebrow">Freelance and contract</p>
+  <h2>Selected client and project work</h2>
+  <p class="copy">Brand, web and print work for churches, small businesses, nonprofits and creative organizations.</p>
+  <div class="work">
+    <figure><div class="ph" data-missing="grove.mp4"><video src="img/grove.mp4" muted loop playsinline autoplay preload="metadata" onerror="this.remove()"></video></div><figcaption><b>The Grove</b>Website strategy, information architecture and content that made a complex organization easier to navigate.</figcaption></figure>
+    <figure><div class="ph" data-missing="aina.mp4"><video src="img/aina.mp4" muted loop playsinline autoplay preload="metadata" onerror="this.remove()"></video></div><figcaption><b>ʻĀina Organics</b>Online store build, visual direction, product experience and photography for a Kauaʻi retail brand.</figcaption></figure>
+    <figure><div class="ph" data-missing="anchored.jpg"><img src="img/anchored.jpg" alt="Anchored Biblical Counseling logo" loading="lazy" onerror="this.remove()"></div><figcaption><b>Anchored Biblical Counseling</b>Brand discovery and identity.</figcaption></figure>
+    <figure><div class="ph" data-missing="annual-report.jpg"><img src="img/annual-report.jpg" alt="Annual report spreads" loading="lazy" onerror="this.remove()"></div><figcaption><b>Annual report</b>Editorial layout and content development with about a dozen contributors.</figcaption></figure>
+    <figure><div class="ph" data-missing="youth-print.jpg"><img src="img/youth-print.jpg" alt="Youth ministry print pieces" loading="lazy" onerror="this.remove()"></div><figcaption><b>Youth ministry print</b>Outreach, events and family communication.</figcaption></figure>
+    <figure><div class="ph" data-missing="arts-publication.jpg"><img src="img/arts-publication.jpg" alt="Regional arts publication" loading="lazy" onerror="this.remove()"></div><figcaption><b>Arts publication</b>Design, creative direction, artwork photography and artist interviews.</figcaption></figure>
+    <figure><div class="ph" data-missing="visitor-guide.jpg"><img src="img/visitor-guide.jpg" alt="Visitor guide" loading="lazy" onerror="this.remove()"></div><figcaption><b>Visitor experience</b>Content organization and editorial design for first-time guests.</figcaption></figure>
+    <figure><div class="ph" data-missing="merch.jpg"><img src="img/merch.jpg" alt="Branded apparel" loading="lazy" onerror="this.remove()"></div><figcaption><b>Merchandise</b>Apparel for church, school and campus communities, plus a Shopify store.</figcaption></figure>
+    <figure><div class="ph" data-missing="conference.jpg"><img src="img/conference.jpg" alt="Conference logo and branding" loading="lazy" onerror="this.remove()"></div><figcaption><b>Conference identity</b>Logo and event branding.</figcaption></figure>
+  </div>
+</div></section>
+
+<!-- RANGE -->
+<section id="range"><div class="wrap">
+  <p class="eyebrow">Range</p>
+  <h2>The work behind the work</h2>
+  <p class="copy">Before marketing, I spent 14 years at a small IT company, working my way from admin to technician to Help Desk Manager, and starting its residential services division. That's why I'm comfortable on the technical side of a campaign, not just the creative side.</p>
+  <div class="range">
+    <div><b>Marketing and analytics</b><p>Google Ads and Ad Grants, Google Analytics, Search Console, SEO, conversion tracking, segmentation, reporting.</p></div>
+    <div><b>Web</b><p>WordPress, FACTS, Squarespace, Subsplash, Shopify, Carrd, GitHub Pages, HTML and CSS, landing pages, site structure.</p></div>
+    <div><b>Email, text and app</b><p>Email campaigns and automations, text journeys, mobile app messaging.</p></div>
+    <div><b>Design</b><p>Photoshop, Illustrator, InDesign, Canva, photography, print production, brand systems.</p></div>
+    <div><b>Systems</b><p>ConnectWise, ticketing, database migrations, software rollouts, user administration, troubleshooting.</p></div>
+    <div><b>Projects and AI</b><p>Asana, Notion, Slack, Teams, Trello, Basecamp. Practical AI for research, drafting and workflow.</p></div>
+  </div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <p class="eyebrow">Get in touch</p>
+  <h2>Thanks for looking.</h2>
+  <p class="copy">If something here is close to what you need, I'd love to talk. My résumé is available on request.</p>
+  <div class="btns">
+    <a class="btn solid" href="mailto:hello@katekness.com">hello@katekness.com</a>
+    <a class="btn" href="https://www.linkedin.com/in/katekness" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Kate Kness · Tempe, Arizona</span><a href="/">katekness.com</a></div></footer>
+</body>
+</html>
