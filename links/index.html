@@ -80,9 +80,9 @@ footer a{color:var(--navy);font-weight:700;text-decoration:none}
     <img src="../stickers/notnow.webp" alt="">
     <div><strong>Get the book</strong><span>Girl, Listen. Plus the check-in kit, stickers and totes.</span></div><span class="go">→</span>
   </a>
-  <a class="link" href="https://katekness.substack.com/subscribe?utm_source=links" target="_blank" rel="noopener">
+  <a class="link" id="substack-link" href="https://katekness.substack.com/subscribe?utm_source=links" target="_blank" rel="noopener">
     <span class="dot" style="background:#fff5d6" aria-hidden="true">✎</span>
-    <div><strong>Now That You Mention It</strong><span>My weekly writing. Work, life and the things we stop noticing. Free.</span></div><span class="go">→</span>
+    <div><strong>Now That You Mention It</strong><span id="substack-latest">My weekly writing. Work, life and the things we stop noticing. Free.</span></div><span class="go">→</span>
   </a>
 
   <nav class="social" aria-label="Elsewhere">
@@ -97,5 +97,12 @@ footer a{color:var(--navy);font-weight:700;text-decoration:none}
 <script>document.querySelectorAll("[data-until]").forEach(function(el){ if (new Date() >= new Date(el.dataset.until+"T00:00:00-07:00")) el.remove(); });
 document.querySelectorAll("[data-from]").forEach(function(el){ if (new Date() < new Date(el.dataset.from+"T00:00:00-07:00")) el.remove(); });</script>
 <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c5d701dc8b6d43088110704865e924c1"}'></script><!-- End Cloudflare Web Analytics -->
+<script>
+fetch("/links/latest-post.json", {cache: "no-cache"}).then(function(r){ return r.json(); }).then(function(p){
+  if (!p || !p.title || !p.url) return;
+  document.getElementById("substack-latest").textContent = "New: " + p.title;
+  document.getElementById("substack-link").href = p.url + (p.url.indexOf("?") < 0 ? "?" : "&") + "utm_source=links";
+}).catch(function(){});
+</script>
 </body>
 </html>
