@@ -14,36 +14,36 @@
 <meta property="og:image" content="https://katekness.com/og.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#f5f3eb">
-<link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="icon" href="../favicon.png" type="image/png" sizes="192x192">
-<link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<meta name="theme-color" content="#CF0554">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/kk2.css">
+
 <style>
-:root{--paper:#f5f3eb;--card:#fffdfa;--ink:#544a4a;--body:#6c6464;--line:#e0ddd5;--gold:#86704c;--goldsoft:#b09c79;
---display:"Gloock",Georgia,serif;--sans:"Open Sans","Helvetica Neue",Arial,sans-serif;color-scheme:light}
-*{box-sizing:border-box}html,body{margin:0}
-body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7}
-a{color:var(--gold)}
-.nav{position:sticky;top:0;background:rgba(245,243,235,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:5}
-.nav .in{max-width:820px;margin:0 auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:16px}
-.brand{font-family:var(--display);font-size:1.35rem;color:var(--ink);text-decoration:none}
-.back{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);text-decoration:none;border:1.5px solid var(--ink);border-radius:44px;padding:9px 16px}
-main{max-width:820px;margin:0 auto;padding:48px 20px 72px}
-h1{font-family:var(--display);font-weight:400;font-size:clamp(2.2rem,5vw,3.2rem);line-height:1.05;margin:0 0 8px}
-h2{font-family:var(--display);font-weight:400;font-size:1.7rem;line-height:1.15;margin:48px 0 10px;padding-top:28px;border-top:1px solid var(--line);scroll-margin-top:80px}
-h3{font-size:1rem;font-weight:700;margin:26px 0 4px}
-p{margin:0 0 12px;color:var(--body)} li{color:var(--body);margin-bottom:6px} b{color:var(--ink)}
-.date{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
-.toc{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 0}
-.toc a{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:44px;padding:9px 16px}
-footer{border-top:1px solid var(--line)}footer .in{max-width:820px;margin:0 auto;padding:26px 20px;font-size:13px;color:var(--body);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
-footer a{color:var(--ink);font-weight:600;text-decoration:none}
-</style>
+header.top{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:24px 0;flex-wrap:wrap}
+nav.links{display:flex;gap:26px;flex-wrap:wrap}
+nav.links a{color:var(--ink);font:500 15px var(--sans);text-decoration:none}
+nav.links a:hover,nav.links a[aria-current]{color:var(--pink)}
+footer{background:var(--ink);color:var(--blush);padding:58px 0 30px}
+footer .sign{display:flex;align-items:flex-end;justify-content:space-between;gap:30px;flex-wrap:wrap}
+footer h2{font-family:var(--serif);font-weight:400;font-size:46px;line-height:1;margin:0}
+footer .sign p{font-family:var(--read);font-size:16px;margin:12px 0 0;color:#E9D6DB}
+footer .fine{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:48px;padding-top:20px;border-top:1px solid rgba(250,217,224,.2);font-size:13px;color:#C9B6BC}
+footer .fine a{color:#F2DDE3}
+.prose{max-width:720px;margin:0 auto;padding:40px 28px 90px}
+.prose h1{font-family:var(--serif);font-weight:400;font-size:clamp(44px,6vw,64px);line-height:1;margin:0 0 18px;text-wrap:balance}
+.prose h2{font-family:var(--serif);font-weight:400;font-size:28px;line-height:1.15;margin:40px 0 12px;text-wrap:balance}
+.prose p,.prose li{font-family:var(--read);font-size:17px;line-height:1.7;color:var(--body);text-wrap:pretty}
+.prose p{margin:0 0 14px}
+.prose ul{padding-left:22px;margin:0 0 16px}
+.prose .lede{font-size:21px;color:var(--ink)}
+.prose .date{font-family:var(--sans);font-size:13px;color:var(--muted)}
+.prose a{color:var(--pink)}</style>
 </head>
 <body>
-<header class="nav"><div class="in"><a class="brand" href="../">Kate Kness</a><a class="back" href="../">Back home</a></div></header>
-<main>
+<div class="wrap"><header class="top"><a class="mark" href="/" aria-label="Kate Kness, home"><svg viewBox="8 4 24 33" aria-hidden="true"><path d="M12 5H30C30 17 27 28 21 36H8C11 27 12 16 12 5Z" fill="#DF1F79"/></svg><span>kate kness</span></a><nav class="links" aria-label="Main"><a href="/book/">the book</a><a href="/first-pages/">first pages</a><a href="/fascia/">what is fascia?</a><a href="https://katekness.substack.com">writing</a><a href="mailto:hello@katekness.com">say hello</a></nav></header></div>
+<main class="prose">
 <h1>Privacy Policy</h1>
 <p class="date">Effective date: November 15, 2026</p>
 <p>Welcome to katekness.com. Your privacy matters to me.</p>
@@ -122,7 +122,16 @@ footer a{color:var(--ink);font-weight:600;text-decoration:none}
 <h2>12. Contact</h2>
 <p>Questions about this policy or your personal information? Email me at <a href="mailto:hello@katekness.com">hello@katekness.com</a>.</p>
 </main>
-<footer><div class="in"><span>© 2026 Kate Kness</span><a href="../">katekness.com</a></div></footer>
+<footer>
+  <div class="wrap">
+    <div class="sign">
+      <div><h2>pull up a chair.</h2><p>Letters from me, a few times a month. Listen close.</p></div>
+      <a class="btn" href="https://tally.so/r/8NNgYY?source=privacy" data-tally-open="8NNgYY" data-tally-layout="modal" data-tally-width="420" data-tally-hidden-fields="source=privacy">get notified</a>
+    </div>
+    <div class="fine"><span>© 2026 Kate Kness · <a href="mailto:hello@katekness.com">hello@katekness.com</a> · <a href="/privacy/">privacy</a></span><span>I also help owner-led businesses run without them at <a href="https://theclarityforward.com">Clarity Forward →</a></span></div>
+  </div>
+</footer>
+<script async src="https://tally.so/widgets/embed.js"></script>
 <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c5d701dc8b6d43088110704865e924c1"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
