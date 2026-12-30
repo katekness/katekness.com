@@ -1,0 +1,44 @@
+@font-face{font-family:"DM Serif Display";font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/dm-serif-display-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"DM Serif Display";font-style:italic;font-weight:400;font-display:swap;src:url(/assets/fonts/dm-serif-display-latin-400-italic.woff2) format("woff2")}
+@font-face{font-family:"Literata";font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/literata-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Literata";font-style:italic;font-weight:400;font-display:swap;src:url(/assets/fonts/literata-latin-400-italic.woff2) format("woff2")}
+@font-face{font-family:"DM Sans";font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/dm-sans-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"DM Sans";font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/dm-sans-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/bricolage-grotesque-latin-600-normal.woff2) format("woff2")}
+
+:root{
+  --rasp:#CF0554;      /* big color fields, matches the cover sweater */
+  --pink:#DF1F79;      /* buttons, links, small accents */
+  --blush:#FAD9E0;     /* lettering on raspberry */
+  --soft:#FCE8EE;      /* soft section background */
+  --cherry:#96151D;    /* book chapter titles */
+  --ink:#1A1418;
+  --body:#4A3E43;
+  --muted:#7E6E74;
+  --serif:"DM Serif Display",Georgia,serif;
+  --read:"Literata",Georgia,serif;
+  --sans:"DM Sans","Helvetica Neue",Arial,sans-serif;
+  --mark:"Bricolage Grotesque","DM Sans",sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#fff;color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--pink)}
+a:hover{color:var(--rasp)}
+img{max-width:100%;display:block}
+.serif{font-family:var(--serif);font-weight:400;text-wrap:balance}
+.read{font-family:var(--read);text-wrap:pretty}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:999px;border:0;background:var(--pink);color:#fff;font:500 15px var(--sans);letter-spacing:.01em;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--rasp);color:#fff}
+.btn.ghost{background:transparent;color:var(--pink);box-shadow:inset 0 0 0 1.5px var(--pink)}
+.btn.ghost:hover{background:var(--soft);color:var(--rasp)}
+.btn.blush{background:var(--blush);color:var(--rasp)}
+.btn.blush:hover{background:#fff}
+.mark{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.mark svg{height:26px;width:auto}
+.mark span{font-family:var(--mark);font-weight:600;font-size:26px;letter-spacing:-.03em}
+:focus-visible{outline:2px solid var(--pink);outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
