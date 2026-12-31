@@ -48,7 +48,7 @@ footer .fine a{color:#F2DDE3}
 .bhero h1{font-family:var(--serif);font-weight:400;font-size:clamp(56px,7.5vw,90px);line-height:.95;letter-spacing:-.015em;margin:14px 0 0}
 .bhero .sub{font-family:var(--serif);font-style:italic;font-size:clamp(22px,2.4vw,28px);color:var(--pink);margin:10px 0 0}
 .bhero .lede{font-family:var(--read);font-size:18px;line-height:1.6;color:var(--body);max-width:500px;margin:22px 0 0;text-wrap:pretty}
-.bhero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.bhero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}
 .ed-card{flex:0 0 auto;width:min(330px,80vw);aspect-ratio:330/475;margin:0 auto;background:var(--rasp);color:var(--blush);border-radius:3px 8px 8px 3px;box-shadow:0 28px 50px rgba(70,20,40,.28);transform:rotate(2.5deg);padding:40px 34px;display:flex;flex-direction:column;justify-content:space-between}
 .ed-card .lb{font:500 11px var(--sans);letter-spacing:.18em;text-transform:uppercase}
 .ed-card h2{font-family:var(--serif);font-weight:400;font-size:44px;line-height:1;margin:0}
@@ -59,10 +59,19 @@ footer .fine a{color:#F2DDE3}
 .quote cite{display:block;margin-top:18px;font:500 11px var(--sans);font-style:normal;letter-spacing:.18em;text-transform:uppercase}
 .said{padding:80px 0}
 .said h2,.buy h2,.ask h2,.rev h2,.talk h2{font-family:var(--serif);font-weight:400;font-size:clamp(34px,4vw,46px);line-height:1.02;margin:0}
-.said .grid{columns:3 280px;column-gap:48px;margin-top:34px}
-.said figure{break-inside:avoid;margin:0 0 30px}
-.said blockquote{margin:0;font-family:var(--read);font-size:18px;line-height:1.55;color:var(--ink)}
-.said figcaption{margin-top:8px;font-size:13px;color:var(--muted)}
+.said{text-align:center}
+.said h2{font-family:var(--read)!important;font-style:italic;font-size:17px!important;color:var(--pink)}
+.rq{display:grid;max-width:880px;margin:34px auto 0}
+.rq .q{grid-area:1/1;margin:0;opacity:0;visibility:hidden;transition:opacity .5s}
+.rq .q.on{opacity:1;visibility:visible}
+.said blockquote{margin:0;font-family:var(--serif);font-size:clamp(26px,3.4vw,40px);line-height:1.2;color:var(--ink);text-wrap:balance}
+.said figcaption{margin-top:18px;font-size:14px;color:var(--muted)}
+.rqnav{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:30px}
+.rqnav>button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--pink);background:#fff;color:var(--pink);font:500 18px var(--sans);cursor:pointer}
+.rqdots{display:flex;gap:8px}
+.rqdots button{width:10px;height:10px;padding:0;border-radius:50%;border:0;background:#EBC3D0;cursor:pointer}
+.rqdots button[aria-current=true]{background:var(--pink)}
+.bhero .relaunch{font-family:var(--read);font-style:italic;font-size:16px;color:var(--pink);margin:22px 0 0}
 .said figcaption b{color:var(--ink);font-weight:500}
 .buy{background:var(--soft);padding:76px 0}
 .buy .cols{display:flex;gap:60px;flex-wrap:wrap}
@@ -105,10 +114,11 @@ footer .fine a{color:#F2DDE3}
 <div class="wrap">
   <section class="bhero">
     <div class="txt">
-      <p class="kicker">Second edition coming 2027, with a foreword by Carla Stecco, MD.</p>
+      <p class="kicker">Book one of the Girl, Listen series</p>
       <h1>Girl, Listen</h1>
       <p class="sub">Your fascia needs to talk to you</p>
       <p class="lede">A gentle, conversational introduction to fascia, the connective tissue woven through your whole body, told in fascia’s own (slightly sassy) voice. Not a textbook. Not a fix-yourself manual. Just a long-overdue introduction.</p>
+      <p class="relaunch">Second edition coming 2027, with a foreword by Carla Stecco, MD.</p>
       <div class="ctas"><a class="btn" href="https://tally.so/r/8NNgYY?source=book-hero" data-tally-open="8NNgYY" data-tally-layout="modal" data-tally-width="420" data-tally-hidden-fields="source=book-hero">get notified</a><a class="btn ghost" href="/first-pages/">read the first pages</a></div><p style="margin:16px 0 0;font-size:14px;color:var(--muted)">Want it now? <a href="#buy">The first edition is out in paperback, hardcover and Kindle.</a></p>
     </div>
     <div class="ed-card" aria-label="Second edition, coming 2027">
@@ -125,7 +135,8 @@ footer .fine a{color:#F2DDE3}
 </section>
 <section class="said" id="reviews"><div class="wrap">
   <h2>what readers are saying</h2>
-  <div class="grid"><figure><blockquote>“I felt my body relaxing within the first few pages, which is not normally what happens when I pick up self-help.”</blockquote><figcaption><b>Mindi Leatham</b> · Artist</figcaption></figure><figure><blockquote>“It feels like you’re conversing with a girlfriend. This book doesn’t have pressure behind it.”</blockquote><figcaption><b>Trish R.</b> · Reader</figcaption></figure><figure><blockquote>“It aligns with how I think about the body and nervous system, but in a creative and accessible way.”</blockquote><figcaption><b>Natalie Elliott, PhD</b> · Scientist</figcaption></figure><figure><blockquote>“It felt like an invitation to slow down, listen to my body, and respond with more awareness.”</blockquote><figcaption><b>Christine</b> · Pastor</figcaption></figure><figure><blockquote>“It was presented in a creative and gentle way… more like a conversation, which felt relaxed and inviting.”</blockquote><figcaption><b>Alicia Suarez</b> · Teen Recovery Counselor</figcaption></figure><figure><blockquote>“I felt like I learned something new in a way that was engaging and easy to understand.”</blockquote><figcaption><b>Cara Havens</b> · Therapist</figcaption></figure><figure><blockquote>“A must read for girls of all ages.”</blockquote><figcaption><b>Beverly Parker</b> · Amazon reviewer</figcaption></figure><figure><blockquote>“Listening to our body can change the way we feel physically and emotionally.”</blockquote><figcaption><b>RoxanneR</b> · Amazon reviewer</figcaption></figure></div>
+  <div class="rq" id="rq" aria-live="polite"><figure class="q on"><blockquote>“I felt my body relaxing within the first few pages, which is not normally what happens when I pick up self-help.”</blockquote><figcaption><b>Mindi Leatham</b> · Artist</figcaption></figure><figure class="q"><blockquote>“It feels like you’re conversing with a girlfriend. This book doesn’t have pressure behind it.”</blockquote><figcaption><b>Trish R.</b> · Reader</figcaption></figure><figure class="q"><blockquote>“It aligns with how I think about the body and nervous system, but in a creative and accessible way.”</blockquote><figcaption><b>Natalie Elliott, PhD</b> · Scientist</figcaption></figure><figure class="q"><blockquote>“It felt like an invitation to slow down, listen to my body, and respond with more awareness.”</blockquote><figcaption><b>Christine</b> · Pastor</figcaption></figure><figure class="q"><blockquote>“It was presented in a creative and gentle way… more like a conversation, which felt relaxed and inviting.”</blockquote><figcaption><b>Alicia Suarez</b> · Teen Recovery Counselor</figcaption></figure><figure class="q"><blockquote>“I felt like I learned something new in a way that was engaging and easy to understand.”</blockquote><figcaption><b>Cara Havens</b> · Therapist</figcaption></figure><figure class="q"><blockquote>“A must read for girls of all ages.”</blockquote><figcaption><b>Beverly Parker</b> · Amazon reviewer</figcaption></figure><figure class="q"><blockquote>“Listening to our body can change the way we feel physically and emotionally.”</blockquote><figcaption><b>RoxanneR</b> · Amazon reviewer</figcaption></figure></div>
+  <div class="rqnav"><button type="button" id="rqprev" aria-label="Previous review">←</button><div class="rqdots" id="rqdots"></div><button type="button" id="rqnext" aria-label="Next review">→</button></div>
 </div></section>
 <section class="buy" id="buy"><div class="wrap"><div class="cols">
   <div>
@@ -218,6 +229,12 @@ footer .fine a{color:#F2DDE3}
   sel.addEventListener("change",function(){country=sel.value; try{localStorage.setItem("kk-country",country);}catch(e){} render();});
   tabs.hidden=false; where.hidden=false; render();
 })();
+(function(){var qs=document.querySelectorAll('#rq .q'),dots=document.getElementById('rqdots');if(!qs.length)return;var i=0,t=null,still=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches,bs=[];
+qs.forEach(function(q,n){var d=document.createElement('button');d.type='button';d.setAttribute('aria-label','Show review '+(n+1));d.addEventListener('click',function(){show(n);go()});dots.appendChild(d);bs.push(d)});
+function show(n){i=(n+qs.length)%qs.length;qs.forEach(function(q,k){q.classList.toggle('on',k===i)});bs.forEach(function(b,k){b.setAttribute('aria-current',k===i?'true':'false')})}
+function go(){if(still)return;clearInterval(t);t=setInterval(function(){show(i+1)},7000)}
+document.getElementById('rqprev').addEventListener('click',function(){show(i-1);go()});document.getElementById('rqnext').addEventListener('click',function(){show(i+1);go()});
+var r=document.getElementById('rq');r.addEventListener('mouseenter',function(){clearInterval(t)});r.addEventListener('mouseleave',go);show(0);go()})();
 </script>
 <footer>
   <div class="wrap">
