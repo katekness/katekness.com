@@ -1,17 +1,27 @@
 # Kate Kness
 
-> Kate Kness is an Arizona-based strategist, author and digital builder. She writes, builds, and connects the dots: business strategy through Clarity Forward, the book Girl, Listen, and custom digital tools built for real people.
-
-## Work
-- [Clarity Forward](https://theclarityforward.com): operational strategy for business and nonprofit leaders, founded by Kate. Start with the free three-minute [Clarity Snapshot](https://snapshot.theclarityforward.com/).
-- Custom digital tools, such as Clarity Kiosk, built around how an organization actually works.
+> Kate Kness is an Arizona author. Her first book, Girl, Listen: Your Fascia Needs to Talk to You, is a gentle, funny, science-backed introduction to fascia, told in fascia's own (slightly sassy) voice. The second edition, coming in 2027, includes a foreword by fascia researcher Carla Stecco, MD.
 
 ## Books
-- [Girl, Listen: Your Fascia Needs to Talk to You](https://katekness.com/book/) (Skye Press). The relationship between the body, emotions, and lived experience, told in fascia's own (slightly sassy) voice. ISBN 979-8-9954458-1-4 (paperback), 979-8-9954458-2-1 (hardcover). Available on Amazon, Barnes & Noble, and at Grove Coffee in Chandler, AZ.
-- [What is fascia? Plain answers](https://katekness.com/fascia/): what fascia is, what it does, why it gets tight, and whether stress and emotions play a part, with sources.
+- [Girl, Listen: Your Fascia Needs to Talk to You](https://katekness.com/book/) by Kate Kness (Skye Press). Book one of the Girl, Listen series. A conversational introduction to fascia, the connective tissue woven through the whole body. Not a textbook and not a fix-yourself manual.
+  - First edition (May 2026): paperback ISBN 979-8-9954458-1-4, hardcover ISBN 979-8-9954458-2-1, Kindle ASIN B0GV4F3B1Y. Available on Amazon, Barnes & Noble, Bookshop.org, and with signed copies at Grove Coffee in Chandler, AZ. Any bookstore or library can order it by ISBN.
+  - Second edition (coming 2027): new cover, added material, and a foreword by Carla Stecco, MD.
+- [Read the first pages](https://katekness.com/first-pages/): the full introduction, free, no sign-up needed.
+
+## About the foreword
+- Carla Stecco, MD, is a professor of anatomy at the University of Padova, an orthopaedic surgeon and a founding member of the Fascia Research Society. She wrote the foreword to the second edition of Girl, Listen. From the foreword: "Kate has given fascia a voice. Now it is up to us to listen."
+
+## Learn about fascia
+- [What is fascia? Plain answers](https://katekness.com/fascia/): what fascia is, what it does, why it gets tight, and whether stress and emotions play a part, with sources. Curious, not clinical, and not medical advice.
 
 ## Writing
-- [Now That You Mention It](https://katekness.substack.com): Kate's free weekly Substack about work, life and the things we stop noticing.
+- [Now That You Mention It](https://katekness.substack.com): Kate's free weekly Substack about the body, work, life and the things we stop noticing.
+
+## Talks, podcasts and book clubs
+- Kate speaks about fascia and body awareness for podcasts, events and book clubs. Contact hello@katekness.com.
+
+## Also
+- Kate also runs [Clarity Forward](https://theclarityforward.com), helping owner-led businesses run without depending on the owner.
 
 ## Contact
 - Email: hello@katekness.com
