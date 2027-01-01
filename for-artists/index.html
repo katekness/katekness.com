@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Make a page of Girl, Listen | Kate Kness</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="A little invitation for women artists: make an accent page for the second edition of Girl, Listen.">
+<meta property="og:title" content="Want to make a page of my book?">
+<meta property="og:description" content="A little invitation for women artists: an accent page in the second edition of Girl, Listen, out February 14.">
+<meta property="og:image" content="https://katekness.com/og.jpg">
+<meta name="theme-color" content="#CF0554">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/kk2.css">
+<style>
+body{background:#FFFBF7}
+.top{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+.top small{font:500 11px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.lbl{font:500 11px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--rasp);margin:0 0 14px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;letter-spacing:-.01em;text-wrap:balance}
+p{margin:0 0 14px}
+.hero{padding-top:40px;padding-bottom:64px}
+.hero h1{font-size:clamp(46px,7.4vw,96px);line-height:.95;color:var(--rasp);max-width:11ch}
+.hero .sub{font-family:var(--read);font-size:clamp(18px,2vw,22px);line-height:1.55;color:var(--body);max-width:34em;margin-top:26px}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.facts{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.facts span{font:500 13px var(--sans);background:#fff;border:1px solid #F1D5DE;border-radius:999px;padding:8px 14px;color:var(--ink)}
+.facts b{color:var(--rasp);font-weight:500}
+section{padding:72px 0}
+.story{background:var(--rasp);color:#FFF1F4}
+.story .grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.story h2{font-size:clamp(34px,4.4vw,56px);line-height:1;color:var(--blush)}
+.story p{font-family:var(--read);font-size:18px;line-height:1.6}
+.story p.lbl{font:500 11px var(--sans);letter-spacing:.2em}
+.story .quote{margin-top:26px;padding-top:22px;border-top:2px solid #D49A3A;max-width:30em}
+.story .quote q{font-family:var(--serif);font-style:italic;font-size:26px;line-height:1.2;color:#fff;quotes:"\201C" "\201D"}
+.story .quote small{display:block;margin-top:10px;font:500 11px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--blush)}
+.story .wink{font-size:16px;color:var(--blush)}
+.ask h2,.vibe h2,.how h2,.send h2{font-size:clamp(34px,4.4vw,56px);line-height:1;color:var(--rasp)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:34px}
+.card{background:#fff;border-radius:20px;padding:26px;border:1px solid #F3DCE3}
+.card h3{font-size:26px;color:var(--ink);margin-bottom:8px}
+.card p{font-family:var(--read);font-size:16px;line-height:1.55;color:var(--body);margin:0}
+.vibe{background:#fff}
+.vibe .intro{font-family:var(--read);font-size:19px;line-height:1.6;color:var(--body);max-width:38em;margin-top:18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0}
+.chips span{font:500 13px var(--sans);padding:7px 13px;border-radius:999px;background:var(--soft);color:var(--rasp)}
+.boardwin{margin-top:34px;border-radius:22px;background:#FFF7F9;border:1px solid #F3DCE3;padding:18px;overflow:hidden}
+.pinwrap{display:flex;justify-content:center;min-height:200px;align-items:center}
+.pinwrap>a{font:500 15px var(--sans)}
+.tile{break-inside:avoid;margin:0 0 16px;border-radius:16px;overflow:hidden;position:relative}
+.tile .sw{width:100%;aspect-ratio:var(--r,3/4)}
+.tile figcaption{position:absolute;left:10px;bottom:10px;font:500 11px var(--sans);letter-spacing:.06em;background:rgba(255,255,255,.92);color:var(--ink);padding:5px 10px;border-radius:999px}
+.tile img{width:100%;height:auto}
+.leopard{background-color:#E9C38F;background-image:radial-gradient(ellipse 9px 7px at 20% 25%,#3A2416 60%,transparent 62%),radial-gradient(ellipse 14px 10px at 20% 25%,#A8692F 60%,transparent 62%),radial-gradient(ellipse 8px 10px at 70% 65%,#3A2416 60%,transparent 62%),radial-gradient(ellipse 13px 15px at 70% 65%,#A8692F 60%,transparent 62%),radial-gradient(ellipse 6px 5px at 75% 15%,#3A2416 70%,transparent 72%),radial-gradient(ellipse 5px 6px at 30% 80%,#3A2416 70%,transparent 72%);background-size:70px 64px}
+.pin{background:repeating-linear-gradient(90deg,#FCC6CC 0 14px,#C40949 14px 17px)}
+.ging{background-color:#fff;background-image:linear-gradient(90deg,rgba(223,31,121,.45) 50%,transparent 50%),linear-gradient(rgba(223,31,121,.45) 50%,transparent 50%);background-size:36px 36px}
+.dots{background-color:#C40949;background-image:radial-gradient(#FCC6CC 26%,transparent 28%);background-size:34px 34px}
+.check{background-color:#F49AC1;background-image:conic-gradient(#fff 25%,transparent 0 50%,#fff 0 75%,transparent 0);background-size:56px 56px}
+.lemons{background-color:#2E4FA8;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cg%3E%3Cellipse cx='38' cy='40' rx='22' ry='16' fill='%23F7DE45' transform='rotate(-25 38 40)'/%3E%3Cpath d='M52 24c10-8 20-8 26-2-8 6-18 7-26 2z' fill='%2364A35A'/%3E%3Cellipse cx='92' cy='96' rx='20' ry='15' fill='%23F7DE45' transform='rotate(20 92 96)'/%3E%3Cpath d='M76 82c-8-8-18-9-24-4 7 6 17 8 24 4z' fill='%2364A35A'/%3E%3C/g%3E%3C/svg%3E");background-size:120px 120px}
+.oranges{background-color:#FCC6CC;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='110' height='110'%3E%3Cg transform='translate(34 34)'%3E%3Ccircle r='24' fill='%23F08A24'/%3E%3Ccircle r='20' fill='%23FFD7A8'/%3E%3Cg fill='%23F5A044'%3E%3Cpath d='M0 0L0-18A18 18 0 0 1 12.7-12.7Z'/%3E%3Cpath d='M0 0L18 0A18 18 0 0 1 12.7 12.7Z'/%3E%3Cpath d='M0 0L0 18A18 18 0 0 1-12.7 12.7Z'/%3E%3Cpath d='M0 0L-18 0A18 18 0 0 1-12.7-12.7Z'/%3E%3C/g%3E%3C/g%3E%3Ccircle cx='86' cy='84' r='16' fill='%23F08A24'/%3E%3C/svg%3E");background-size:110px 110px}
+.sardines{background-color:#A0CFEA;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='60'%3E%3Cg fill='%232E3F66'%3E%3Cpath d='M8 20c14-10 40-10 58 0-18 10-44 10-58 0z'/%3E%3Cpath d='M66 20l12-8v16z'/%3E%3C/g%3E%3Cg fill='%23E9EEF5'%3E%3Cpath d='M44 48c14-10 40-10 58 0-18 10-44 10-58 0z'/%3E%3Cpath d='M102 48l12-8v16z'/%3E%3C/g%3E%3Ccircle cx='16' cy='19' r='2' fill='%23fff'/%3E%3Ccircle cx='52' cy='47' r='2' fill='%232E3F66'/%3E%3C/svg%3E");background-size:120px 60px}
+.squig{background-color:#DFE95A;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='60'%3E%3Cpath d='M4 30c10-18 20 18 30 0s20 18 30 0 20 18 30 0' fill='none' stroke='%23C40949' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E");background-size:90px 60px}
+.tiger{background-color:#F08A24;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='80'%3E%3Cg fill='%231A1418'%3E%3Cpath d='M0 10c20 4 34 10 44 20-12-4-30-8-44-8z'/%3E%3Cpath d='M100 44c-22 2-38 8-48 18 14-6 32-8 48-6z'/%3E%3Cpath d='M30 60c10 4 18 10 22 18-8-6-16-10-26-12z'/%3E%3C/g%3E%3C/svg%3E");background-size:100px 80px}
+.flowers{background-color:#C40949;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100'%3E%3Cg fill='%23FCC6CC'%3E%3Ccircle cx='30' cy='18' r='9'/%3E%3Ccircle cx='42' cy='30' r='9'/%3E%3Ccircle cx='30' cy='42' r='9'/%3E%3Ccircle cx='18' cy='30' r='9'/%3E%3C/g%3E%3Ccircle cx='30' cy='30' r='6' fill='%23D49A3A'/%3E%3Cg fill='%23fff'%3E%3Ccircle cx='78' cy='68' r='6'/%3E%3Ccircle cx='86' cy='76' r='6'/%3E%3Ccircle cx='78' cy='84' r='6'/%3E%3Ccircle cx='70' cy='76' r='6'/%3E%3C/g%3E%3Ccircle cx='78' cy='76' r='4' fill='%23D49A3A'/%3E%3C/svg%3E");background-size:100px 100px}
+.butter{background-color:#FFF1DE;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cg transform='translate(36 40) rotate(-12)'%3E%3Cpath d='M0 0C-20-22-34-6-18 6-30 18-10 30 0 8Z' fill='%23F49AC1'/%3E%3Cpath d='M0 0C20-22 34-6 18 6 30 18 10 30 0 8Z' fill='%23C40949'/%3E%3Crect x='-1.5' y='-6' width='3' height='20' rx='1.5' fill='%231A1418'/%3E%3C/g%3E%3Cg transform='translate(90 92) rotate(16) scale(.7)'%3E%3Cpath d='M0 0C-20-22-34-6-18 6-30 18-10 30 0 8Z' fill='%23A0CFEA'/%3E%3Cpath d='M0 0C20-22 34-6 18 6 30 18 10 30 0 8Z' fill='%232E4FA8'/%3E%3Crect x='-1.5' y='-6' width='3' height='20' rx='1.5' fill='%231A1418'/%3E%3C/g%3E%3C/svg%3E");background-size:120px 120px}
+.coffee{background-color:#7A3B2E;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='110' height='110'%3E%3Cg transform='translate(20 26)'%3E%3Cpath d='M0 10h40l-5 30H5z' fill='%23FFFBF7'/%3E%3Cpath d='M40 16c10 0 10 14 0 14' fill='none' stroke='%23FFFBF7' stroke-width='4'/%3E%3Cpath d='M12 0c-4 4 4 6 0 9M24 0c-4 4 4 6 0 9' stroke='%23FCC6CC' stroke-width='2.5' fill='none' stroke-linecap='round'/%3E%3C/g%3E%3Ccircle cx='84' cy='86' r='5' fill='%23D49A3A'/%3E%3C/svg%3E");background-size:110px 110px}
+.dragon{background-color:#1F6E6B;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cg transform='translate(56 58) rotate(-30)'%3E%3Cellipse cx='-16' cy='-6' rx='16' ry='5' fill='%23B8E3DF' opacity='.9'/%3E%3Cellipse cx='16' cy='-6' rx='16' ry='5' fill='%23B8E3DF' opacity='.9'/%3E%3Cellipse cx='-14' cy='4' rx='13' ry='4' fill='%23FCC6CC' opacity='.9'/%3E%3Cellipse cx='14' cy='4' rx='13' ry='4' fill='%23FCC6CC' opacity='.9'/%3E%3Crect x='-2' y='-12' width='4' height='38' rx='2' fill='%23DFE95A'/%3E%3C/g%3E%3C/svg%3E");background-size:120px 120px}
+.solid{background:#F49AC1;display:flex;align-items:flex-end;justify-content:flex-start;padding:22px}
+.solid i{font-family:var(--serif);font-size:26px;color:#A8103E}
+.solid2{background:linear-gradient(180deg,#C40949 0 62%,#FFFBF7 62%)}
+.how .grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:28px}
+.how ul{margin:0;padding:0;list-style:none}
+.how li{font-family:var(--read);font-size:17px;line-height:1.55;color:var(--body);padding:12px 0;border-top:1px solid #F1D5DE}
+.how li b{font-family:var(--sans);font-weight:500;color:var(--ink)}
+.send{background:var(--soft)}
+.send .intro{font-family:var(--read);font-size:18px;line-height:1.6;color:var(--body);max-width:36em;margin-top:16px}
+.pass{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;background:#fff;border-radius:20px;padding:20px 24px;margin-top:22px;max-width:760px}
+.pass p{margin:0;font-family:var(--read);font-size:17px;color:var(--body)}
+.pass b{font-family:var(--sans);font-weight:500;color:var(--ink)}
+.formwrap{background:#fff;border-radius:24px;padding:20px 24px;margin-top:30px;max-width:760px}
+footer .fine{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:28px 0 40px;font-size:13px;color:var(--muted)}
+footer a{color:var(--muted)}
+@media (max-width:860px){.story .grid,.how .grid{grid-template-columns:1fr;gap:28px}.cards{grid-template-columns:1fr}section{padding:56px 0}}
+</style>
+</head>
+<body>
+<div class="wrap"><header class="top"><a class="mark" href="/" aria-label="Kate Kness, home"><svg viewBox="8 4 24 33" aria-hidden="true"><path d="M12 5H30C30 17 27 28 21 36H8C11 27 12 16 12 5Z" fill="#DF1F79"/></svg><span>kate kness</span></a><small>a little invitation</small></header></div>
+
+<main>
+<div class="wrap hero">
+  <p class="lbl">for the artists I admire</p>
+  <h1>want to make a page of my book?</h1>
+  <p class="sub">I’m relaunching <i>Girl, Listen</i> on Valentine’s Day, as a love letter from your body. And I’d love for its accent pages, the little breathers between chapters, to be made by women artists. That’s where you come in.</p>
+  <div class="ctas"><a class="btn" href="#send">count me in</a><a class="btn ghost" href="#vibe">see the vibe</a></div>
+  <div class="facts"><span>art due <b>Friday, January 29</b></span><span>book out <b>February 14</b></span><span>credit <b>twice</b> in every copy</span></div>
+</div>
+
+<section class="story">
+  <div class="wrap grid">
+    <div>
+      <p class="lbl" style="color:var(--blush)">the backstory</p>
+      <h2>she got a foreword. so she’s getting a makeover.</h2>
+    </div>
+    <div>
+      <p><i>Girl, Listen</i> is a short, funny, science-backed book written in fascia’s own voice. Fascia is the connective tissue woven through your whole body, and most of us have never been introduced.</p>
+      <p>The first edition came out last May. This winter I did something brave and asked Dr. Carla Stecco to write the foreword. She’s a professor of anatomy at the University of Padova in Italy and one of the world’s leading fascia researchers. Her work has shaped fascia research. She said yes.</p>
+      <p>So the second edition gets a new cover, a roomier and prettier inside, and pages made by you.</p>
+      <div class="quote"><q>Kate has given fascia a voice. Now it is up to us to listen.</q><small>Carla Stecco, MD · from the foreword</small></div>
+      <p class="wink" style="margin-top:22px">And who knows. Padova is a long way from Arizona, but maybe there’s an Italian edition in this book’s future someday. (Wink.)</p>
+    </div>
+  </div>
+</section>
+
+<section class="ask">
+  <div class="wrap">
+    <p class="lbl">the ask</p>
+    <h2>one page. your style. my book.</h2>
+    <div class="cards">
+      <div class="card"><h3>what you make</h3><p>An accent page: a full page of art that sits between chapters and gives the reader a breath. New work or something you’ve already made that fits the vibe.</p></div>
+      <div class="card"><h3>what you get</h3><p>Two mentions in every copy: your name on or beside your page, and a spot in the Featured Artists list at the back, with where to find you. I’ll tag you when I share it, too.</p></div>
+      <div class="card"><h3>the honest part</h3><p>I can’t pay for this one, and I know that’s a real ask. What I can give is a beautiful printed home for your work, credit that stays with it, and me cheering you on loudly.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="vibe" id="vibe">
+  <div class="wrap">
+    <p class="lbl">the vibe</p>
+    <h2>a girls’ girls book.</h2>
+    <p class="intro">Picture walking into Anthropologie, picking this book up off a table, flipping through it, and it feeling right at home. Coffee shop tables. Boutiques. A little sunshine on the Amalfi coast. Things girls just love, for the fun of it. Simple is beautiful here: a great pattern, bold color, unexpected contrast, one small surprising detail.</p>
+    <div class="chips"><span>colorful patterns</span><span>animal prints</span><span>citrus, lemons, oranges</span><span>Italian print art</span><span>sardines and fish</span><span>florals</span><span>butterflies</span><span>dragonflies</span><span>coffee</span><span>fruit</span><span>stripes and gingham</span><span>squiggles</span><span>texture and perspective</span></div>
+    <div class="boardwin">
+      <div class="pinwrap">
+        <a data-pin-do="embedBoard" data-pin-scale-width="110" data-pin-scale-height="520" href="https://www.pinterest.com/hellokatekness/accent-pages/" target="_blank" rel="noopener">See the accent page inspiration board on Pinterest →</a>
+      </div>
+    </div>
+    <p class="intro" style="font-size:15px;margin-top:8px">These are sparks, not rules. Take the feeling and make it yours. Scroll the board, or <a href="https://www.pinterest.com/hellokatekness/accent-pages/" target="_blank" rel="noopener">open it on Pinterest</a>.</p>
+  </div>
+</section>
+
+<section class="how">
+  <div class="wrap">
+    <p class="lbl">the details</p>
+    <h2>a few things to know</h2>
+    <div class="grid">
+      <ul>
+        <li><b>Leave it text-free.</b> Some pages may get a short handwritten-style note from fascia in the open space, so a little breathing room is lovely. If a piece you already made has words in it, send it anyway. I’m open.</li>
+        <li><b>Any medium.</b> Paint, collage, paper cutouts, textiles, digital, a photo you’ve drawn or scribbled on. Texture and perspective are welcome.</li>
+        <li><b>A little cheeky is perfect.</b> Corny, cartoonish or childish isn’t quite it. Think fun and grown-up.</li>
+        <li><b>No need to draw bodies or anatomy.</b> These pages are the breather.</li>
+      </ul>
+      <ul>
+        <li><b>Shape.</b> Portrait, filling a full book page, roughly 5.5 × 8.5 or 6 × 9 inches. I’ll confirm the exact size soon.</li>
+        <li><b>Size.</b> At least 2000 × 3000 pixels, or 300 dpi at print size. Keep important details a little away from the edges, since the art runs to the edge of the page.</li>
+        <li><b>Files.</b> JPG, PNG, PDF or PSD. Upload up to 10 MB each, or share a Drive, Dropbox or WeTransfer link.</li>
+        <li><b>Timing.</b> Art is due Friday, January 29. The book comes out February 14. I’ll let you know either way, and if your piece makes it in you’ll see it before it goes to print.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="send" id="send">
+  <div class="wrap">
+    <p class="lbl">count me in</p>
+    <h2>your page, your credit.</h2>
+    <p class="intro">No art needed yet. Tell me you’re in, or that you’d like to know more, and send your piece whenever it’s ready before January 29. Saying yes includes a short permission slip in plain words: you keep your copyright, and I get to print it, share it and credit you.</p>
+    <div class="formwrap">
+      <iframe data-tally-src="https://tally.so/embed/1WM0Vp?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1" loading="lazy" width="100%" height="900" frameborder="0" marginheight="0" marginwidth="0" title="Count me in: art for Girl, Listen"></iframe>
+    </div>
+    <p class="intro" style="font-size:15px">Questions first? Email me at <a href="mailto:hello@katekness.com">hello@katekness.com</a>.</p>
+    <div class="pass"><p><b>Know a woman artist who’d be perfect for this?</b> Please pass this page along. The more the merrier.</p><button class="btn ghost" type="button" id="share">share this page</button></div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap fine"><span>© 2027 Kate Kness</span><span>thank you for being here.</span></div></footer>
+
+<script src="https://tally.so/widgets/embed.js" async onload="Tally.loadEmbeds()"></script>
+<script async defer src="https://assets.pinterest.com/js/pinit.js"></script>
+<script>document.getElementById("share").addEventListener("click",function(){var u="https://katekness.com/for-artists/",b=this;if(navigator.share){navigator.share({title:"Make a page of Girl, Listen",text:"Kate Kness is inviting women artists to make accent pages for the second edition of Girl, Listen.",url:u}).catch(function(){});}else if(navigator.clipboard){navigator.clipboard.writeText(u).then(function(){b.textContent="link copied";});}else{prompt("Copy this link:",u);}});</script>
+</body>
+</html>
