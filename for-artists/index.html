@@ -80,6 +80,13 @@ section{padding:72px 0}
 .pass{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;background:#fff;border-radius:20px;padding:20px 24px;margin-top:22px;max-width:760px}
 .pass p{margin:0;font-family:var(--read);font-size:17px;color:var(--body)}
 .pass b{font-family:var(--sans);font-weight:500;color:var(--ink)}
+.palette{display:grid;grid-template-columns:1fr 1.1fr;gap:36px;align-items:center;margin-top:30px;background:#fff;border:1px solid #F3DCE3;border-radius:22px;padding:28px}
+.palette h3{font-size:30px;color:var(--rasp);margin-bottom:10px}
+.palette p{font-family:var(--read);font-size:17px;line-height:1.6;color:var(--body);margin:0}
+.sw8{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.sw8 li{background:var(--c);border-radius:16px;aspect-ratio:1/1;position:relative}
+.sw8 span{position:absolute;left:8px;bottom:8px;font:500 11px var(--sans);background:rgba(255,255,255,.92);color:var(--ink);border-radius:999px;padding:4px 9px}
+@media (max-width:860px){.palette{grid-template-columns:1fr;gap:20px;padding:22px}}
 .formwrap{background:#fff;border-radius:24px;padding:20px 24px;margin-top:30px;max-width:760px}
 footer .fine{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:28px 0 40px;font-size:13px;color:var(--muted)}
 footer a{color:var(--muted)}
@@ -134,8 +141,21 @@ footer a{color:var(--muted)}
     <div class="chips"><span>colorful patterns</span><span>animal prints</span><span>citrus, lemons, oranges</span><span>Italian print art</span><span>sardines and fish</span><span>florals</span><span>butterflies</span><span>dragonflies</span><span>coffee</span><span>fruit</span><span>stripes and gingham</span><span>squiggles</span><span>texture and perspective</span></div>
     <div class="boardwin">
       <div class="pinwrap">
-        <a data-pin-do="embedBoard" data-pin-scale-width="110" data-pin-scale-height="520" href="https://www.pinterest.com/hellokatekness/accent-pages/" target="_blank" rel="noopener">See the accent page inspiration board on Pinterest →</a>
+        <a data-pin-do="embedBoard" data-pin-board-width="1080" data-pin-scale-width="130" data-pin-scale-height="520" href="https://www.pinterest.com/hellokatekness/accent-pages/" target="_blank" rel="noopener">See the accent page inspiration board on Pinterest →</a>
       </div>
+    </div>
+    <div class="palette">
+      <div><h3>the colors</h3><p>Bright, happy and a little clashing. Saturated color right up against more color: hot pink next to tangerine, turquoise next to cobalt, a pop of sunny yellow, a shot of green. Painterly, handmade, folk-art energy. Black and white work as contrast, not the main event. Muted, dusty or all-beige palettes won’t feel at home here.</p></div>
+      <ul class="sw8" aria-label="Color palette">
+        <li style="--c:#EE2A8A"><span>hot pink</span></li>
+        <li style="--c:#F7A3C8"><span>bubblegum</span></li>
+        <li style="--c:#F47B20"><span>tangerine</span></li>
+        <li style="--c:#FFD23F"><span>sunny yellow</span></li>
+        <li style="--c:#E63B2E"><span>tomato red</span></li>
+        <li style="--c:#2BC4C4"><span>turquoise</span></li>
+        <li style="--c:#2A4FC9"><span>cobalt</span></li>
+        <li style="--c:#1F9A55"><span>kelly green</span></li>
+      </ul>
     </div>
     <p class="intro" style="font-size:15px;margin-top:8px">These are sparks, not rules. Take the feeling and make it yours. Scroll the board, or <a href="https://www.pinterest.com/hellokatekness/accent-pages/" target="_blank" rel="noopener">open it on Pinterest</a>.</p>
   </div>
